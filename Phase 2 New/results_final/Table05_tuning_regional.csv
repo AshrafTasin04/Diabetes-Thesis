@@ -1,0 +1,9 @@
+model,tuning_balanced_accuracy,seconds,best_settings
+Logistic Regression,0.8903,12,"{'smote': 'SMOTE', 'class_weight': None, 'C': 0.01}"
+Decision Tree,0.9215,1,"{'smote': 'none', 'min_samples_leaf': 10, 'max_depth': 3, 'criterion': 'entropy', 'class_weight': 'balanced'}"
+Random Forest,0.8184,28,"{'smote': 'none', 'n_estimators': 150, 'min_samples_leaf': 5, 'max_features': 0.5, 'max_depth': 6, 'class_weight': 'balanced'}"
+AdaBoost,0.8889,20,"{'smote': 'SMOTE', 'n_estimators': 100, 'learning_rate': 0.05}"
+Gradient Boosting,0.6794,28,"{'smote': 'SMOTE', 'subsample': 1.0, 'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.1}"
+XGBoost,0.9171,9,"{'smote': 'SMOTE', 'subsample': 0.8, 'scale_pos_weight': 0.00338409475465313, 'n_estimators': 300, 'max_depth': 3, 'learning_rate': 0.1, 'colsample_bytree': 0.8}"
+LightGBM,0.565,15,"{'smote': 'SMOTE', 'subsample': 0.8, 'num_leaves': 15, 'n_estimators': 150, 'learning_rate': 0.05, 'class_weight': None}"
+CatBoost,0.5811,35,"{'smote': 'SMOTE', 'learning_rate': 0.05, 'l2_leaf_reg': 1, 'iterations': 150, 'depth': 3, 'auto_class_weights': 'None'}"

@@ -1,0 +1,25 @@
+figure,file,caption
+Figure 1,Fig01_class_balance.png,Class distribution of the regional and UCI Sylhet datasets after preprocessing.
+Figure 2,Fig02_numeric_distributions.png,"Distribution of age, BMI, glucose and blood pressure in the regional dataset."
+Figure 3,Fig03_symptoms_by_class.png,Prevalence of each symptom and binary risk factor among diabetic and non-diabetic respondents.
+Figure 4,Fig04_correlation_regional.png,"Pearson correlation matrix, Regional dataset."
+Figure 5,Fig05_correlation_uci.png,"Pearson correlation matrix, UCI Sylhet dataset."
+Figure 6,Fig06_prevalence_by_district.png,Diabetes prevalence by district in the regional dataset.
+Figure 7,Fig07_feature_selection_ranks.png,Feature ranks from six feature selection methods on the training data.
+Figure 8,Fig08_feature_selection_top10.png,Top 10 features by mean rank across six feature selection methods.
+Figure 9,Fig09_model_comparison.png,Accuracy and balanced accuracy of all models under repeated CV.
+Figure 10,Fig10_cv_fold_spread.png,Spread of balanced accuracy across cross-validation folds.
+Figure 11,Fig11_threshold_tuning.png,Effect of decision threshold on balanced accuracy and per-class recall.
+Figure 12,Fig12_confusion_matrix_final.png,Confusion matrices of the final models on the held-out test set.
+Figure 13,Fig13_roc_pr_regional.png,"ROC and precision-recall curves on the test set, Regional dataset."
+Figure 14,Fig14_roc_pr_uci.png,"ROC and precision-recall curves on the test set, UCI Sylhet dataset."
+Figure 15,Fig15_shap_summary_regional.png,"SHAP summary plot for Decision Tree, Regional dataset test set."
+Figure 16,Fig16_shap_importance_regional.png,"Mean absolute SHAP value per feature for Decision Tree, Regional dataset."
+Figure 17,Fig17_shap_waterfall_regional_diabetic.png,SHAP explanation of one diabetic person (Decision Tree).
+Figure 18,Fig18_shap_waterfall_regional_non-diabetic.png,SHAP explanation of one non-diabetic person (Decision Tree).
+Figure 19,Fig19_shap_summary_uci.png,"SHAP summary plot for CatBoost, UCI Sylhet dataset test set."
+Figure 20,Fig20_shap_importance_uci.png,"Mean absolute SHAP value per feature for CatBoost, UCI Sylhet dataset."
+Figure 21,Fig21_shap_waterfall_uci_diabetic.png,SHAP explanation of one diabetic person (CatBoost).
+Figure 22,Fig22_shap_waterfall_uci_non-diabetic.png,SHAP explanation of one non-diabetic person (CatBoost).
+Figure 23,Fig23_permutation_importance.png,"Permutation importance (ELI5 method) on the test set, top 10 features."
+Figure 24,Fig24_shap_by_division.png,Share of SHAP importance of top 12 features in each division (Decision Tree).

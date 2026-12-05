@@ -1,0 +1,21 @@
+feature,test,p_value,effect_size,significant
+bmi,Mann-Whitney U,0.0,0.8588,True
+family_history,Chi-square,0.0,0.0565,True
+glucose_level,Mann-Whitney U,0.0,0.5173,True
+weakness,Chi-square,0.0056,0.0263,True
+delayed_healing,Chi-square,0.0107,0.0242,True
+genital_thrush,Chi-square,0.0197,0.0221,True
+alopecia,Chi-square,0.0203,0.022,True
+sudden_weight_loss,Chi-square,0.0232,0.0215,True
+age,Mann-Whitney U,0.0402,0.195,True
+visual_blurring,Chi-square,0.0986,0.0157,False
+polydipsia,Chi-square,0.1214,0.0147,False
+itching,Chi-square,0.1595,0.0133,False
+polyuria,Chi-square,0.174,0.0129,False
+polyphagia,Chi-square,0.2015,0.0121,False
+blood_pressure,Mann-Whitney U,0.5571,0.0558,False
+irritability,Chi-square,0.6932,0.0037,False
+gender,Chi-square,0.7589,0.0029,False
+partial_paresis,Chi-square,0.9306,0.0008,False
+muscle_stiffness,Chi-square,0.9917,0.0001,False
+obesity,Chi-square,0.9961,0.0,False

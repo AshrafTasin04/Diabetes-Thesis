@@ -1,0 +1,11 @@
+comparison,mean_difference,p_value,significant
+CatBoost vs Baseline (majority),0.4373,0.0625,False
+CatBoost vs Logistic Regression,0.0495,0.1875,False
+CatBoost vs Decision Tree,0.07,0.125,False
+CatBoost vs Random Forest,0.0113,0.875,False
+CatBoost vs AdaBoost,0.0609,0.125,False
+CatBoost vs Gradient Boosting,0.031,0.125,False
+CatBoost vs XGBoost,0.0173,0.625,False
+CatBoost vs LightGBM,0.0227,0.3125,False
+CatBoost vs Soft Voting,0.0148,0.75,False
+CatBoost vs Stacking,0.0065,1.0,False

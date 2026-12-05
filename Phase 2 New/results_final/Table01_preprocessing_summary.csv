@@ -1,0 +1,3 @@
+dataset,raw rows,clean rows,features,diabetic,non-diabetic,non-diabetic %
+Regional,11500,11119,20,11082,37,0.33
+UCI Sylhet,520,251,16,173,78,31.08
