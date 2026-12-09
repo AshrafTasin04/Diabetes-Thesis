@@ -1,0 +1,7 @@
+,sum_mean_abs_shap,share_pct
+"Body weight (BMI, obesity)",2.2718,34.0
+Other symptoms (9),1.8628,27.9
+"Clinical measurements (glucose, blood pressure)",1.1176,16.7
+Family history,0.7656,11.5
+"Classic symptoms (polyuria, polydipsia, polyphagia, weight loss)",0.4686,7.0
+"Demographic (age, gender)",0.1865,2.8

@@ -1,0 +1,4 @@
+comparison,mean_difference,wilcoxon_p,significant_at_0.05
+RF vs LR,0.0339,0.0,True
+RF vs DT,0.0575,0.0,True
+RF vs XGB,0.0153,0.0032,True

@@ -1,0 +1,3 @@
+dataset,train_diabetic_before,train_non_diabetic_before,train_diabetic_after_smote,train_non_diabetic_after_smote,test_diabetic,test_non_diabetic
+Regional dataset,8865,30,8865,8865,2217,7
+UCI Sylhet dataset,138,62,138,138,35,16

@@ -1,0 +1,10 @@
+dataset,item,value
+Regional,raw rows,11500
+Regional,after cleaning,11119
+Regional,diabetic,11082
+Regional,non-diabetic,37
+Regional,districts,56
+UCI,raw rows,520
+UCI,after removing duplicates,251
+UCI,diabetic,173
+UCI,non-diabetic,78

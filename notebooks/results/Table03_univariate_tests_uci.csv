@@ -1,0 +1,17 @@
+feature,test,p_value,effect_size,significant
+polyuria,Chi-square,0.0,0.6124,True
+polydipsia,Chi-square,0.0,0.586,True
+sudden_weight_loss,Chi-square,0.0,0.3638,True
+partial_paresis,Chi-square,0.0,0.3516,True
+polyphagia,Chi-square,0.0,0.3082,True
+gender,Chi-square,0.0,0.3005,True
+irritability,Chi-square,0.0,0.2592,True
+visual_blurring,Chi-square,0.0025,0.1906,True
+alopecia,Chi-square,0.0027,0.189,True
+genital_thrush,Chi-square,0.0041,0.1814,True
+weakness,Chi-square,0.0252,0.1413,True
+muscle_stiffness,Chi-square,0.096,0.1051,False
+obesity,Chi-square,0.255,0.0718,False
+age,Mann-Whitney U,0.4014,0.0663,False
+delayed_healing,Chi-square,0.5225,0.0404,False
+itching,Chi-square,0.7779,0.0178,False

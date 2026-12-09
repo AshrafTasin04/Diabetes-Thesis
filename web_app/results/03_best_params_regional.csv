@@ -1,0 +1,5 @@
+model,best_balanced_accuracy,n_combinations,seconds,model__C,select__k,model__max_depth,model__min_samples_leaf,model__n_estimators,model__learning_rate,model__subsample
+LR,0.932,12,23,0.01,8,,,,,
+DT,0.8891,36,72,,12,3.0,1.0,,,
+RF,0.6237,12,122,,8,10.0,1.0,200.0,,
+XGB,0.7245,24,80,,8,3.0,,200.0,0.05,0.8

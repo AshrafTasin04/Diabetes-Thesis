@@ -1,0 +1,17 @@
+,Mutual information,Chi-square,RFECV (LR),Random Forest,L1 Logistic Reg.,XGBoost gain,mean_rank
+polyuria,1,2,1,1,1,2,1.33
+polydipsia,2,1,1,2,2,1,1.5
+sudden_weight_loss,7,3,1,4,4,3,3.67
+gender,6,7,1,5,3,5,4.5
+partial_paresis,4,4,1,6,7,12,5.67
+irritability,12,5,1,7,5,7,6.17
+polyphagia,3,6,1,8,7,14,6.5
+visual_blurring,5,10,1,9,7,9,6.83
+alopecia,10,9,1,10,7,8,7.5
+genital_thrush,8,8,1,11,6,16,8.33
+delayed_healing,12,16,1,13,7,6,9.17
+age,12,11,15,3,7,10,9.67
+muscle_stiffness,11,14,1,14,7,11,9.67
+itching,12,15,1,12,7,13,10.0
+obesity,12,12,16,15,7,4,11.0
+weakness,9,13,14,16,7,15,12.33

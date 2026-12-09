@@ -1,0 +1,17 @@
+,shap_mean_abs,lime_mean_abs_weight,shap_rank,lime_rank
+polyuria,2.0945,0.3096,1,1
+polydipsia,1.5721,0.2114,2,2
+gender,0.8792,0.1412,3,3
+sudden_weight_loss,0.5707,0.076,4,4
+polyphagia,0.4667,0.0708,5,6
+alopecia,0.4514,0.0501,6,9
+visual_blurring,0.4451,0.0314,7,10
+irritability,0.2978,0.072,8,5
+age,0.2886,0.0,9,13
+itching,0.2673,0.0699,10,7
+genital_thrush,0.2609,0.0553,11,8
+delayed_healing,0.2514,0.0,12,13
+muscle_stiffness,0.2116,0.0014,13,12
+obesity,0.1898,0.0,14,13
+partial_paresis,0.1608,0.0022,15,11
+weakness,0.0856,0.0,16,13

@@ -1,0 +1,14 @@
+comparison,mean_difference,p_value,significant
+Soft Voting vs Baseline (majority),0.4342,0.002,True
+Soft Voting vs Logistic Regression,0.0434,0.2344,False
+Soft Voting vs KNN,0.0291,0.2383,False
+Soft Voting vs SVM,0.031,0.3125,False
+Soft Voting vs ANN,0.0336,0.3047,False
+Soft Voting vs Decision Tree,0.0922,0.002,True
+Soft Voting vs Random Forest,0.019,0.25,False
+Soft Voting vs AdaBoost,0.0726,0.0156,True
+Soft Voting vs Gradient Boosting,0.025,0.375,False
+Soft Voting vs XGBoost,0.0357,0.125,False
+Soft Voting vs LightGBM,0.0167,0.6875,False
+Soft Voting vs CatBoost,0.0119,0.375,False
+Soft Voting vs Stacking,0.0071,1.0,False

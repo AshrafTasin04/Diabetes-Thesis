@@ -1,0 +1,19 @@
+,pooled_roc_auc
+"regional|ANN (imbalanced, no SMOTE)|Test set",0.8572717314259939
+"regional|ANN (imbalanced, no SMOTE)|5-fold CV",0.582962962962963
+"regional|ANN (imbalanced, no SMOTE)|10-fold CV",0.6667155480353449
+regional|ANN (SMOTE-balanced)|Test set,0.9774470004510599
+regional|ANN (SMOTE-balanced)|5-fold CV,0.9814739612709156
+regional|ANN (SMOTE-balanced)|10-fold CV,0.9815754841135552
+regional|FINAL|5-fold CV,0.9614626809550667
+regional|FINAL|10-fold CV,0.966311336717428
+regional|FINAL|Test set,0.9625942393195439
+"uci|ANN (imbalanced, no SMOTE)|Test set",0.9339285714285714
+"uci|ANN (imbalanced, no SMOTE)|5-fold CV",0.9551192145862553
+"uci|ANN (imbalanced, no SMOTE)|10-fold CV",0.9412108461898083
+uci|ANN (SMOTE-balanced)|Test set,0.9321428571428572
+uci|ANN (SMOTE-balanced)|5-fold CV,0.9614305750350631
+uci|ANN (SMOTE-balanced)|10-fold CV,0.9544179523141655
+uci|FINAL|5-fold CV,0.9807152875175316
+uci|FINAL|10-fold CV,0.9761570827489481
+uci|FINAL|Test set,0.9714285714285714

@@ -1,0 +1,17 @@
+,feature_selection_rank,shap_rank_RF,shap_rank_LR,permutation_rank,views_in_top5,mean_rank
+polyuria,1,1,1,1,4,1.0
+polydipsia,2,2,2,2,4,2.0
+gender,4,4,3,4,4,3.75
+sudden_weight_loss,3,3,6,6,2,4.5
+polyphagia,7,5,8,3,2,5.75
+genital_thrush,10,6,5,7,1,7.0
+visual_blurring,8,8,7,5,1,7.0
+partial_paresis,5,7,11,12,1,8.75
+itching,14,12,4,10,1,10.0
+irritability,6,9,9,11,0,8.75
+alopecia,9,11,10,8,0,9.5
+muscle_stiffness,12,14,13,9,0,12.0
+age,12,10,16,13,0,12.75
+delayed_healing,11,15,12,15,0,13.25
+obesity,15,13,14,14,0,14.0
+weakness,16,16,15,15,0,15.5

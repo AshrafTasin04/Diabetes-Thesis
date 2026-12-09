@@ -1,0 +1,5 @@
+,balanced_accuracy,f1_macro,recall_diabetic,recall_non_diabetic,precision_macro,roc_auc,pr_auc_non_diabetic
+LR,0.823,0.79,0.771,0.875,0.784,0.927,0.83
+DT,0.914,0.874,0.829,1.0,0.864,0.895,0.679
+RF,0.943,0.914,0.886,1.0,0.9,0.964,0.906
+XGB,0.914,0.874,0.829,1.0,0.864,0.952,0.897

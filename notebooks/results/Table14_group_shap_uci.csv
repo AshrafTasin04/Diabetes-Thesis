@@ -1,0 +1,5 @@
+,sum_mean_abs_shap,share_pct
+"Classic symptoms (polyuria, polydipsia, polyphagia, weight loss)",4.7041,55.4
+Other symptoms (9),2.432,28.6
+"Demographic (age, gender)",1.1678,13.7
+"Body weight (BMI, obesity)",0.1898,2.2

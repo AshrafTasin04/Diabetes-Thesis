@@ -1,0 +1,40 @@
+report item,report,this notebook,match
+Regional final model is AdaBoost (1 = yes),1.0,1.0,OK
+UCI final model is Soft Voting (1 = yes),1.0,1.0,OK
+Regional threshold,0.52,0.52,OK
+UCI threshold,0.68,0.68,OK
+Table 4.3: AdaBoost 10-fold balanced accuracy,0.927,0.927,OK
+Table 4.3: Stacking 10-fold balanced accuracy,0.926,0.926,OK
+Table 4.4: Soft Voting 10-fold balanced accuracy,0.934,0.934,OK
+Table 4.4: CatBoost 10-fold balanced accuracy,0.922,0.922,OK
+Table 4.5: Stacking 5-fold balanced accuracy (regional),0.926,0.926,OK
+Table 4.6: CatBoost 5-fold balanced accuracy (UCI),0.935,0.935,OK
+Table 4.10: regional test accuracy,0.891,0.891,OK
+Table 4.10: regional test balanced accuracy,0.945,0.945,OK
+Table 4.10: regional test ROC-AUC,0.963,0.963,OK
+Table 4.10: UCI test accuracy,0.824,0.824,OK
+Table 4.10: UCI test balanced accuracy,0.871,0.871,OK
+Table 4.10: UCI test ROC-AUC,0.971,0.971,OK
+Table 3.1: regional training rows after SMOTE,17730.0,17730.0,OK
+Table 3.1: UCI training rows after SMOTE,276.0,276.0,OK
+"Table 4.11: regional ANN with SMOTE, test accuracy",0.968,0.968,OK
+"Table 4.11: regional ANN without SMOTE, 10-fold ROC-AUC",0.677,0.677,OK
+"Table 4.11: UCI ANN without SMOTE, test accuracy",0.843,0.843,OK
+Table 4.15: regional SHAP vs LIME Spearman rho,0.74,0.74,OK
+Table 4.15: UCI SHAP vs LIME Spearman rho,0.85,0.85,OK
+Table 4.15: regional top-5 overlap,5.0,5.0,OK
+Table 4.15: UCI top-5 overlap,4.0,4.0,OK
+Figure 4.24: regional BMI group share (%),34.0,34.0,OK
+Figure 4.24: UCI classic symptoms share (%),55.4,55.4,OK
+Table 4.18: UCI polyuria OR,23.5,23.5,OK
+Table 4.18: UCI polydipsia OR,29.6,29.6,OK
+Table 4.18: regional BMI OR,1.72,1.72,OK
+Table 4.18: regional glucose OR (per 10 mg/dL),1.18,1.18,OK
+Table 4.18: regional age OR (per 10 years),1.26,1.26,OK
+Table 4.18: medication adherence OR,0.69,0.69,OK
+"Table 4.20: lifestyle only, 10-fold balanced accuracy",0.49,0.49,OK
+"Table 4.20: lifestyle only, 5-fold balanced accuracy",0.491,0.491,OK
+"Table 4.20: clinical only, 10-fold ROC-AUC",0.974,0.974,OK
+"Table 4.20: clinical + lifestyle, 10-fold ROC-AUC",0.957,0.957,OK
+"Table 4.20: lifestyle only, test balanced accuracy",0.487,0.487,OK
+Figure 4.31: food habits SHAP share (%),17.9,17.9,OK

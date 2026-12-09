@@ -1,0 +1,14 @@
+comparison,mean_difference,p_value,significant
+AdaBoost vs Baseline (majority),0.4271,0.002,True
+AdaBoost vs Logistic Regression,0.0126,0.416,False
+AdaBoost vs KNN,0.1591,0.0273,True
+AdaBoost vs SVM,0.0582,0.2324,False
+AdaBoost vs ANN,0.0424,1.0,False
+AdaBoost vs Decision Tree,0.0527,0.8457,False
+AdaBoost vs Random Forest,0.1033,0.084,False
+AdaBoost vs Gradient Boosting,0.1059,0.0254,True
+AdaBoost vs XGBoost,0.0514,0.5391,False
+AdaBoost vs LightGBM,0.2627,0.002,True
+AdaBoost vs CatBoost,0.2955,0.002,True
+AdaBoost vs Soft Voting,0.0165,0.7695,False
+AdaBoost vs Stacking,0.0015,0.3223,False

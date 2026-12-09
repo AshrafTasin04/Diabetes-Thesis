@@ -1,0 +1,3 @@
+,final model,accuracy,balanced_accuracy,f1_macro,recall_diabetic,recall_non_diabetic,precision_macro,roc_auc,pr_auc_non_diabetic
+Regional dataset,AdaBoost (threshold 0.52),0.891,0.945,0.498,0.89,1.0,0.514,0.963,0.058
+UCI Sylhet dataset,Soft Voting (threshold 0.68),0.824,0.871,0.816,0.743,1.0,0.82,0.971,0.927
