@@ -28,6 +28,7 @@ table can be checked and re-run.
 | `notebooks/extra/Thesis_Pipeline_Earlier.ipynb` | Earlier version of the full pipeline, kept for reference. It selected models with 5-fold CV (final models Stacking and CatBoost). The report's final numbers come from the main notebook, not this one. |
 | `web_app/` | Streamlit web prototype (Section 4.4.1): predicts diabetes risk for one person and explains it with SHAP. It uses models saved during development (Logistic Regression, Decision Tree, Random Forest, XGBoost), as the report states. |
 | `requirements.txt` | Python packages for running the notebooks locally. |
+| `archive/Phase 2 New (old)/` | Files uploaded earlier in the project (old report draft and an earlier, quicker run). Superseded by the files above; kept only for history. |
 
 ## Final results (held-out test sets)
 
