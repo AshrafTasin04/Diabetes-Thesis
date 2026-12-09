@@ -12,7 +12,7 @@ table can be checked and re-run.
 [`notebooks/Thesis_Report_All_Code.ipynb`](notebooks/Thesis_Report_All_Code.ipynb) on GitHub, or download
 [`notebooks/Thesis_Report_All_Code.html`](notebooks/Thesis_Report_All_Code.html) and open it in a browser.
 
-**Run it yourself:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AshrafTasin04/diabetes-risk-factors-thesis/blob/main/notebooks/Thesis_Report_All_Code.ipynb)
+**Run it yourself:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AshrafTasin04/Diabetes-Thesis/blob/main/notebooks/Thesis_Report_All_Code.ipynb)
 
 ## Repository contents
 
